@@ -74,8 +74,42 @@
 }
 
 @media (max-width: 768px) {
+  .terms-page {
+    padding: 80px 12px 40px;
+  }
+
   .terms-page-container {
-    padding: 40px 24px;
-    border-radius: 0;
+    padding: 24px 16px;
+  }
+
+  .terms-page-title {
+    font-size: 1.6rem;
+    margin-bottom: 24px;
+    letter-spacing: 0.05em;
+  }
+
+  .terms-section {
+    margin-bottom: 24px;
+  }
+
+  .terms-section h2 {
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+    padding-left: 12px;
+  }
+
+  .terms-section p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .terms-list {
+    margin: 12px 0 0 20px;
+  }
+
+  .terms-list li {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 8px;
   }
 }

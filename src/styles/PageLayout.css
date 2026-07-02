@@ -76,13 +76,17 @@
 }
 
 @media (max-width: 768px) {
+  .page-layout-header {
+    padding: 36px 14px 20px;
+  }
+
   .page-layout-title {
     font-size: 2rem;
   }
 
   .page-layout-nav {
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 16px;
   }
 
   .page-layout-nav a {

@@ -99,38 +99,56 @@
   color: #ffffff;
 }
 
-.social-link.niconico:hover {
-  background: #252525;
-  color: #ffffff;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
 @media (max-width: 768px) {
+  .world-view {
+    padding: 20px 0;
+  }
+
   .world-view-container {
-    padding: 40px 24px;
+    padding: 28px 16px;
   }
 
   .world-view-title {
-    font-size: 1.8rem;
+    font-size: 1.25rem !important;
+    margin-bottom: 10px;
+    letter-spacing: 0.02em;
   }
 
   .world-view-description {
-    font-size: 1rem;
+    font-size: 0.75rem !important;
+    margin-bottom: 18px;
+    line-height: 1.4;
   }
 
-  .world-view-content {
-    font-size: 0.95rem;
-    line-height: 2;
+  .theme-item-mayoi .world-view-title,
+  .theme-item-node03 .world-view-title,
+  .theme-item-around .world-view-title {
+    font-size: 1.25rem !important;
   }
+
+  .theme-item-mayoi .world-view-description,
+  .theme-item-node03 .world-view-description,
+  .theme-item-around .world-view-description {
+    font-size: 0.75rem !important;
+  }
+
+  .social-links {
+    gap: 16px;
+  }
+
+  .social-link {
+    width: 40px;
+    height: 40px;
+  }
+
+  .social-link svg,
+  .social-link img {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.social-link.niconico:hover {
+  background: #252525;
+  color: #ffffff;
 }
