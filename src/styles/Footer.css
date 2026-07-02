@@ -46,7 +46,7 @@
     letter-spacing: 0.05em;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 950px) {
     .footer {
         padding: 40px 0 30px;
     }

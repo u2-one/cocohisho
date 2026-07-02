@@ -120,7 +120,7 @@
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 950px) {
   .character-list {
     padding: 24px 0;
   }

@@ -29,7 +29,7 @@
 }
 
 /* モバイル対応 */
-@media (max-width: 768px) {
+@media (max-width: 950px) {
   .scroll-to-top-button {
     width: 2.5rem;
     height: 2.5rem;

@@ -300,7 +300,7 @@
     }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 950px) {
     .character-detail-intro {
         flex-direction: column;
         gap: 40px;

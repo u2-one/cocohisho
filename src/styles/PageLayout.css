@@ -75,7 +75,7 @@
   padding: 40px 20px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 950px) {
   .page-layout-header {
     padding: 36px 14px 20px;
   }

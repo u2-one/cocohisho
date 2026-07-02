@@ -256,7 +256,7 @@
   }
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 950px) {
   .top-page-grid {
     gap: 30px;
   }
@@ -270,7 +270,7 @@
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 950px) {
   .top-page {
     background-position: center 16%;
     padding-top: 64px;
