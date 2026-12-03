@@ -24,7 +24,7 @@ UTAU向けの無料音声ライブラリを配布するサイトです。
 
 - React 18
 - TypeScript
-- React Router 6
+- React Router 7
 - Vite
 - CSS3
 
