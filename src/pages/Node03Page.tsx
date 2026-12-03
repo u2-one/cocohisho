@@ -1,8 +1,7 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import PageLayout from '../components/PageLayout';
-import WorldView from '../components/WorldView';
-import CharacterList from '../components/CharacterList';
+import WorldLibraryPage from '../components/WorldLibraryPage';
 import CharacterDetail from '../components/CharacterDetail';
 import { node03Data } from '../data/node03/node03Data';
 import { Theme } from '../types';
@@ -21,15 +20,15 @@ function Node03Page(): JSX.Element {
   const basePath = `/${pageName}`;
 
   return (
-    <PageLayout theme={theme} pageName={pageName} data={node03Data} basePath={basePath} themeId="node03">
+    <PageLayout theme={theme} pageName={pageName} data={node03Data} themeId="node03">
       <Routes>
         <Route
           path="/"
-          element={<WorldView data={node03Data} />}
+          element={<WorldLibraryPage data={node03Data} characters={node03Data.characters} basePath={basePath} />}
         />
         <Route
           path="/characters"
-          element={<CharacterList characters={node03Data.characters} basePath={basePath} />}
+          element={<WorldLibraryPage data={node03Data} characters={node03Data.characters} basePath={basePath} />}
         />
         <Route
           path="/characters/:characterId"

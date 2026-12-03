@@ -9,6 +9,9 @@ const Footer: React.FC = () => {
         <footer className="footer">
             <div className="footer-container">
                 <div className="footer-content">
+                    <Link to="/cocohisho" className="footer-logo" aria-label="避暑地トップページ">
+                        <img src="assets/images/logo.png" alt="" />
+                    </Link>
                     <div className="footer-copyright">
                         &copy; {currentYear} 避暑地. All rights reserved.
                     </div>

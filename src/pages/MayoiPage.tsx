@@ -1,8 +1,7 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import PageLayout from '../components/PageLayout';
-import WorldView from '../components/WorldView';
-import CharacterList from '../components/CharacterList';
+import WorldLibraryPage from '../components/WorldLibraryPage';
 import CharacterDetail from '../components/CharacterDetail';
 import { mayoiData } from '../data/mayoi/mayoiData';
 import { Theme } from '../types';
@@ -21,15 +20,15 @@ function MayoiPage(): JSX.Element {
   const basePath = `/${pageName}`;
 
   return (
-    <PageLayout theme={theme} pageName={pageName} data={mayoiData} basePath={basePath} themeId="mayoi">
+    <PageLayout theme={theme} pageName={pageName} data={mayoiData} themeId="mayoi">
       <Routes>
         <Route
           path="/"
-          element={<WorldView data={mayoiData} />}
+          element={<WorldLibraryPage data={mayoiData} characters={mayoiData.characters} basePath={basePath} />}
         />
         <Route
           path="/characters"
-          element={<CharacterList characters={mayoiData.characters} basePath={basePath} />}
+          element={<WorldLibraryPage data={mayoiData} characters={mayoiData.characters} basePath={basePath} />}
         />
         <Route
           path="/characters/:characterId"

@@ -3,7 +3,7 @@
   padding: 120px 20px 60px;
   background: #fafafa;
   color: var(--theme-text);
-  font-family: inherit;
+  font-family: 'Outfit', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Meiryo', sans-serif;
 }
 
 .about-page-container {
@@ -17,11 +17,13 @@
 }
 
 .about-page-title {
-  font-size: 2.5rem;
-  font-weight: 700;
+  font-family: 'Shippori Mincho', 'Yu Mincho', serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 600;
   margin-bottom: 40px;
   text-align: center;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.16em;
+  font-feature-settings: 'palt';
   color: var(--theme-text);
 }
 
@@ -30,13 +32,16 @@
 }
 
 .about-section h2 {
-  font-size: 1.5rem;
-  font-weight: 700;
+  font-family: 'Shippori Mincho', 'Yu Mincho', serif;
+  font-size: 1.38rem;
+  font-weight: 600;
   margin-bottom: 24px;
   text-align: center;
   color: #333333;
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
   padding-bottom: 16px;
+  letter-spacing: 0.07em;
+  font-feature-settings: 'palt';
 }
 
 .about-creators {
@@ -82,7 +87,9 @@
 }
 
 .about-creator--node03 .about-creator-body h3 {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Outfit', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.06em;
   color: #61eb46;
   text-shadow: none;
 }
@@ -94,7 +101,8 @@
 }
 
 .about-creator--mayoi .about-creator-body h3 {
-  font-family: 'Hiragino Mincho ProN', serif;
+  font-family: 'Shippori Mincho', 'Yu Mincho', serif;
+  font-weight: 500;
   color: #5383c3;
   text-shadow: none;
 }
@@ -106,8 +114,10 @@
 }
 
 .about-creator--around .about-creator-body h3 {
-  font-family: serif;
-  letter-spacing: 0.05em;
+  font-family: 'Shippori Mincho', 'Yu Mincho', serif;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  font-feature-settings: 'palt';
   color: #7a5a9e;
   text-shadow: none;
 }
@@ -146,19 +156,19 @@
 }
 
 .about-creator h3 {
-  font-size: 1.5rem;
-  font-weight: 700;
+  font-family: 'Shippori Mincho', 'Yu Mincho', serif;
+  font-size: 1.38rem;
+  font-weight: 600;
   margin: 0;
   letter-spacing: 0.04em;
-  font-family: inherit;
 }
 
 .about-creator p {
-  font-size: 1.05rem;
-  line-height: 1.8;
+  font-family: 'Outfit', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Meiryo', sans-serif;
+  font-size: 1rem;
+  line-height: 1.9;
   margin: 0;
   opacity: 0.95;
-  font-family: inherit;
   white-space: pre-wrap;
 }
 

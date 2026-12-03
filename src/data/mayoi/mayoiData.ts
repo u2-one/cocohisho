@@ -15,8 +15,8 @@ export const mayoiData: PageData = {
   twitterUrl: 'https://x.com/kagyuu_K/media',
   niconicoUrl: 'https://www.nicovideo.jp/user/130445924',
   worldView: {
-    title: '当機関は皆様からのご報告を\nお待ちしております。',
-    description: '※この報告はフィクションであり、実在の人物や団体、事件とは一切関係ありません。',
+    title: '当機関は皆様からの\nご報告をお待ちしております。',
+    description: '※この報告はフィクションであり、\n実在の人物や団体、事件とは一切関係ありません。',
   },
   characters: [
     {

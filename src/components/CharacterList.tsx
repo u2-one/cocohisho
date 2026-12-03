@@ -37,7 +37,7 @@ function CharacterList({ characters, basePath }: CharacterListProps): JSX.Elemen
     <div className="character-list">
       <div className="character-list-container">
         <div className="character-list-grid">
-          {characters.map((character) => {
+            {characters.map((character) => {
             const charStyle = {
               '--char-color': character.color || 'var(--theme-primary)',
               '--char-color-rgb': character.color ? hexToRgb(character.color) : 'var(--theme-primary-rgb)',
@@ -74,7 +74,7 @@ function CharacterList({ characters, basePath }: CharacterListProps): JSX.Elemen
                 </div>
               </Link>
             );
-          })}
+            })}
         </div>
       </div>
     </div>

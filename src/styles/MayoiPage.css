@@ -25,17 +25,54 @@
 
 /* ARCH SHAPES for Mayoi - Ensuring pure clipping (Only for list cards) */
 .theme-item-mayoi .character-card {
-  border-radius: 200px 200px 0 0 !important;
+  border-radius: 180px 180px 12px 12px !important;
   overflow: hidden;
 }
 
 .theme-item-mayoi .world-view-container,
 .theme-item-mayoi .download-library-card {
-  border-radius: 60px !important;
-  background: rgba(255, 255, 255, 0.95);
-  border: 1px solid rgba(var(--theme-primary-rgb), 0.2);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
-  backdrop-filter: blur(10px);
+  border-radius: 28px !important;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(var(--theme-primary-rgb), 0.22);
+  box-shadow: 0 14px 34px rgba(47, 72, 98, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.theme-item-mayoi .world-view-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 18px 0 28px;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  text-align: center;
+}
+
+.theme-item-mayoi .world-view-site-title {
+  color: var(--theme-primary);
+  font-family: 'Hiragino Mincho ProN', serif;
+  letter-spacing: 0.12em;
+}
+
+@media (max-width: 760px) {
+  .theme-item-mayoi .world-view-container {
+    padding-bottom: 22px;
+  }
+}
+
+.theme-item-mayoi .character-card {
+  box-shadow: 0 12px 28px rgba(61, 99, 143, 0.1);
+}
+
+.theme-item-mayoi .character-card-image {
+  border-radius: 180px 180px 0 0 !important;
+}
+
+.theme-item-mayoi .character-detail-image {
+  border-radius: 180px 180px 14px 14px;
+  box-shadow: 0 16px 36px rgba(61, 99, 143, 0.14);
 }
 
 .theme-item-mayoi .world-view-title,

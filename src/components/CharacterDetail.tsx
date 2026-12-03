@@ -58,6 +58,12 @@ const CharacterDetail: React.FC<CharacterDetailProps> = ({ characters, theme, ba
 
     return (
         <div className="character-detail" style={detailStyle}>
+            <nav className="character-detail-back-navigation" aria-label="音源一覧へのナビゲーション">
+                <Link to={`${basePath}/characters`} className="back-link">
+                    ← 音声ライブラリ一覧に戻る
+                </Link>
+            </nav>
+
             <div className="character-detail-intro">
                 <div className="character-detail-image">
                     <img src={character.detailImageUrl || character.imageUrl} alt={character.name} />
@@ -188,12 +194,6 @@ const CharacterDetail: React.FC<CharacterDetailProps> = ({ characters, theme, ba
                         </div>
                     ))}
                 </div>
-            </div>
-
-            <div className="character-detail-footer">
-                <Link to={`${basePath}/characters`} className="back-link">
-                    ← 音声ライブラリ一覧に戻る
-                </Link>
             </div>
 
             {activeSampleVideo && activeSampleVideo.embedUrl && (

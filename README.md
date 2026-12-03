@@ -25,15 +25,15 @@ UTAU向けの無料音声ライブラリを配布するサイトです。
 - React 18
 - TypeScript
 - React Router 6
-- Webpack 5
+- Vite
 - CSS3
 
 ## セットアップ
 
 ### 必要な環境
 
-- Node.js (v16以上推奨)
-- npm または yarn
+- Node.js 26 LTS
+- npm
 
 ## ライセンス
 

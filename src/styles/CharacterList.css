@@ -1,34 +1,33 @@
 .character-list {
-  padding: 40px 0;
-  animation: fadeIn 0.8s ease-out;
+  padding: 20px 0;
 }
 
 
 
 .character-list-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 32px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: clamp(18px, 2.5vw, 30px);
 }
 
 .character-card {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(var(--char-border-color-rgb), 0.2);
-  border-radius: 0;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(var(--char-border-color-rgb), 0.24);
+  border-radius: 12px;
   overflow: hidden;
-  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  transition: transform 0.32s cubic-bezier(0.2, 0.75, 0.25, 1), box-shadow 0.32s ease, border-color 0.32s ease, background-color 0.32s ease;
   text-decoration: none;
   color: inherit;
   display: flex;
   flex-direction: column;
-  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(18, 26, 38, 0.08);
 }
 
 .character-card:hover {
-  transform: translateY(-8px);
-  background: rgba(255, 255, 255, 0.07);
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.96);
   border-color: var(--char-color);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 18px 34px rgba(18, 26, 38, 0.16), 0 0 0 1px rgba(var(--char-color-rgb), 0.12);
 }
 
 .character-card-image {
@@ -36,6 +35,7 @@
   aspect-ratio: 4/5;
   overflow: hidden;
   background: rgba(var(--char-color-rgb), 0.05);
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -60,9 +60,11 @@
 }
 
 .character-card-name {
-  font-size: 1.5rem;
+  font-size: clamp(1.2rem, 1.8vw, 1.55rem);
   font-weight: 700;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
   color: var(--char-text-color);
 }
 
@@ -76,21 +78,23 @@
 }
 
 .character-card-description {
-  font-size: 0.95rem;
+  font-size: 0.98rem;
   color: var(--theme-text);
   opacity: 0.7;
   margin-bottom: 20px;
-  line-height: 1.6;
+  line-height: 1.75;
   flex: 1;
 }
 
 .character-card-library-count {
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   color: var(--char-text-color);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   opacity: 0.8;
+  padding-top: 12px;
+  border-top: 1px solid rgba(var(--char-border-color-rgb), 0.18);
 }
 
 .character-card-placeholder {
@@ -108,18 +112,6 @@
   padding: 20px;
 }
 
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
 @media (max-width: 950px) {
   .character-list {
     padding: 24px 0;
@@ -131,21 +123,32 @@
   }
 
   .character-card-info {
-    padding: 12px;
+    padding: 14px;
   }
 
   .character-card-name {
-    font-size: 1rem;
+    font-size: clamp(0.95rem, 3.4vw, 1.15rem);
     margin-bottom: 8px;
   }
 
   .character-card-description {
-    font-size: 0.8rem;
-    line-height: 1.45;
-    margin-bottom: 12px;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    margin-bottom: 14px;
   }
 
   .character-card-library-count {
-    font-size: 0.72rem;
+    font-size: 0.76rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .character-list-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .character-card-image {
+    aspect-ratio: 5 / 4;
   }
 }

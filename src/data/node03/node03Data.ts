@@ -17,7 +17,7 @@ export const node03Data: PageData = {
   niconicoUrl: 'https://www.nicovideo.jp/user/87696577',
   worldView: {
     title: 'お、っと、博士……？',
-    description: '歌は俺たちが頑張りますから、……博士はエレキギターを弾いててくださいね。',
+    description: '歌は俺たちが頑張りますから、\n……博士はエレキギターを弾いててくださいね。',
   },
   characters: [
     {

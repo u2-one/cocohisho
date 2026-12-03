@@ -1,8 +1,7 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import PageLayout from '../components/PageLayout';
-import WorldView from '../components/WorldView';
-import CharacterList from '../components/CharacterList';
+import WorldLibraryPage from '../components/WorldLibraryPage';
 import CharacterDetail from '../components/CharacterDetail';
 import { aroundData } from '../data/around/aroundData';
 import { Theme } from '../types';
@@ -21,15 +20,15 @@ function AroundTheClockPage(): JSX.Element {
   const basePath = `/${pageName}`;
 
   return (
-    <PageLayout theme={theme} pageName={pageName} data={aroundData} basePath={basePath} themeId="around">
+    <PageLayout theme={theme} pageName={pageName} data={aroundData} themeId="around">
       <Routes>
         <Route
           path="/"
-          element={<WorldView data={aroundData} />}
+          element={<WorldLibraryPage data={aroundData} characters={aroundData.characters} basePath={basePath} />}
         />
         <Route
           path="/characters"
-          element={<CharacterList characters={aroundData.characters} basePath={basePath} />}
+          element={<WorldLibraryPage data={aroundData} characters={aroundData.characters} basePath={basePath} />}
         />
         <Route
           path="/characters/:characterId"

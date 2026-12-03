@@ -7,89 +7,62 @@
   display: flex;
   flex-direction: column;
   transition: background-color 0.5s ease, color 0.5s ease;
+  isolation: isolate;
 }
 
 .page-layout-header {
-  padding: 60px 20px 40px;
+  padding: clamp(32px, 5vw, 62px) 20px 8px;
   text-align: center;
   position: relative;
 }
 
 .page-layout-title {
   font-family: 'Shippori Mincho', serif;
-  font-size: 3rem;
+  font-size: clamp(2rem, 4vw, 3.25rem);
   font-weight: 700;
   letter-spacing: 0.15em;
   color: var(--theme-text);
-  margin-bottom: 40px;
+  margin-bottom: 0;
   position: relative;
   display: inline-block;
   text-shadow: 0 0 20px rgba(var(--theme-primary-rgb), 0.3);
 }
 
-.page-layout-nav {
-  display: flex;
-  justify-content: center;
-  gap: 40px;
-  margin-top: 20px;
-}
-
-.page-layout-nav a {
-  font-size: 0.9rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  color: var(--theme-text);
-  opacity: 0.6;
-  padding: 10px 0;
-  position: relative;
-  transition: opacity 0.3s ease;
-}
-
-.page-layout-nav a:hover,
-.page-layout-nav a.active {
-  opacity: 1;
-}
-
-.page-layout-nav a::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background-color: var(--theme-primary);
-  transform: scaleX(0);
-  transition: transform 0.3s ease;
-}
-
-.page-layout-nav a.active::after {
-  transform: scaleX(1);
-}
-
 .page-layout-content {
   flex: 1;
   width: 100%;
-  max-width: 1000px;
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 40px 20px;
+  padding: 28px 28px 72px;
+}
+
+.page-layout a:focus-visible,
+.page-layout button:focus-visible {
+  outline: 3px solid var(--theme-primary);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-layout *,
+  .page-layout *::before,
+  .page-layout *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 @media (max-width: 950px) {
   .page-layout-header {
-    padding: 36px 14px 20px;
+    padding: 30px 14px 12px;
   }
 
   .page-layout-title {
-    font-size: 2rem;
+    font-size: clamp(1.7rem, 6vw, 2.4rem);
   }
 
-  .page-layout-nav {
-    flex-wrap: wrap;
-    gap: 16px;
-  }
-
-  .page-layout-nav a {
-    font-size: 0.8rem;
+  .page-layout-content {
+    padding: 18px 16px 48px;
   }
 }

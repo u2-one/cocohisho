@@ -9,9 +9,9 @@ interface WorldViewProps {
 function WorldView({ data }: WorldViewProps): JSX.Element {
   return (
     <div className="world-view">
-      <div className="world-view-container">
-        <h2 className="world-view-title">{data.worldView.title}</h2>
-        <p className="world-view-description">{data.worldView.description}</p>
+      <div className="world-view-container world-view-container--identity">
+        <div className="world-view-copy">
+          <h1 className="world-view-site-title">{data.pageName}</h1>
 
         {(data.twitterUrl || data.youtubeUrl || data.niconicoUrl) && (
           <div className="social-links">
@@ -38,6 +38,7 @@ function WorldView({ data }: WorldViewProps): JSX.Element {
             )}
           </div>
         )}
+        </div>
       </div>
     </div>
   );
