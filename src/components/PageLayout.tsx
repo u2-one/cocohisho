@@ -50,8 +50,8 @@ function PageLayout({ children, theme, pageName, data, themeId }: PageLayoutProp
   useEffect(() => {
     if (!showEntryIntro) return undefined;
 
-    const leaveTimer = window.setTimeout(() => setIsEntryIntroLeaving(true), 2450);
-    const hideTimer = window.setTimeout(() => setShowEntryIntro(false), 3000);
+    const leaveTimer = window.setTimeout(() => setIsEntryIntroLeaving(true), 3450);
+    const hideTimer = window.setTimeout(() => setShowEntryIntro(false), 4000);
 
     return () => {
       window.clearTimeout(leaveTimer);

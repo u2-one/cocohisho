@@ -298,7 +298,7 @@
   opacity: 0;
   filter: blur(6px);
   transform: translateY(8px);
-  animation: page-entry-catch-reveal 0.82s cubic-bezier(0.2, 0.7, 0.2, 1) 0.08s forwards;
+  animation: page-entry-catch-reveal 1.27s cubic-bezier(0.2, 0.7, 0.2, 1) 0.08s forwards;
 }
 
 .page-entry-intro-copy p {
@@ -313,7 +313,7 @@
   line-break: strict;
   opacity: 0;
   filter: blur(4px);
-  animation: page-entry-description-reveal 0.86s ease-out 0.52s forwards;
+  animation: page-entry-description-reveal 1.31s ease-out 0.52s forwards;
 }
 
 .page-entry-intro--leaving {
